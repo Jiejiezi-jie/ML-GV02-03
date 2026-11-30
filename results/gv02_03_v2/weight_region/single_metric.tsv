@@ -1,0 +1,3 @@
+variant	matches_possible	min_weight_exact	max_weight_exact	min_included	max_included	example_weight	example_overlap	example_exits	example_enters
+novelty_only	True	18442622950/42324909311	29508196720/62094009077	True	False	0.45	20		
+uniqueness_only	False					0.45	16	vae_candidate_000058,vae_candidate_000345,vae_candidate_000364,vae_candidate_000536	vae_candidate_000396,vae_candidate_000493,vae_candidate_000623,vae_candidate_000752

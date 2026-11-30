@@ -94,6 +94,8 @@ python experiments/build_project_report.py --output results/reproductions/report
 
 结题探索分析另见[四项探索报告](results/gv02_03_v2/exploration_member_a_v1/EXPLORATION_REPORT.md)。报告包含自定义组成一致性评分、配对覆盖落差、双指标权重对照及门槛换榜分解，并给出复现命令。
 
+[探索 2、3 的补充实验与答辩结论](reports/配对覆盖与双指标权重.md)给出了控制新颖性和长度后的配对覆盖差、替换一至两名候选的收益，以及维持原加权 Top-20 的连续权重范围。
+
 [第四项答辩讲解](reports/配对门槛换榜_答辩讲解.md)给出了九组结构域设置共同保留加权 Top-20 的门槛区间，并检验了固定 50% 配对门槛时，至少要新增几对可靠距离才可能换榜。
 
 [参考库更新实验](results/gv02_03_v2/reference_update_member_a_v1/REFERENCE_UPDATE_REPORT.md)用同源簇隔离的参考划分模拟入库、撤簇和等量删减，并用保留量曲线与单条、双条撤回穷举检验何时需要重排名单。

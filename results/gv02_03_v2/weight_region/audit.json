@@ -1,0 +1,11 @@
+{
+  "ranking_pool": 114,
+  "budget": 20,
+  "membership_inequalities": 1880,
+  "reproduced_grid_cases": 104,
+  "input_sha256": {
+    "ranking_pool_scores.tsv": "05d52d7375520ed34b2c1ac036d9db0d5245bef778907f44fe34cc7ea30dd76d",
+    "weighted_sum_top20.tsv": "8d37d2219b724712755efca9d8342143a925f8da2887cb44e8f9ed33c2db11c7",
+    "redundancy_equal_perturbation.tsv": "bd6c99394dd4a78b89e6b450ad49d7556919416837d22f5fbdd6eb8ce60b9077"
+  }
+}
