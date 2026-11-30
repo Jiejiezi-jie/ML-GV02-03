@@ -1,0 +1,4 @@
+strategy	missing_pairs	missing_pairs_touching_three_lowest_coverage	fraction_missing_touching_three	fraction_all_pairs_touching_three	matched_concentration_mean	matched_concentration_p025	matched_concentration_p975	matched_draws_with_missing_pairs
+weighted_sum	39	24	0.6153846153846154	0.28421052631578947	0.6298967268555985	0.47911057692307696	0.8125578703703703	1000
+pareto	44	28	0.6363636363636364	0.28421052631578947	0.6762866400392502	0.6	0.78125	1000
+dimension_round_robin	41	25	0.6097560975609756	0.28421052631578947	0.7100765955042759	0.5555555555555556	0.9	1000
