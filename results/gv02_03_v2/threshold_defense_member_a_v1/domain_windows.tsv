@@ -1,0 +1,10 @@
+score_factor	coverage_offset	domain_score_cutoff	model_coverage_cutoff	domain_pool_size	possible_pairs_per_candidate	integer_cutoffs_tested	lower_exclusive_pairs	upper_inclusive_pairs	lower_exclusive_pct	upper_inclusive_pct	enter_at_lower_bound	exit_at_lower_bound	exit_above_upper_bound	enter_above_upper_bound
+0.8	-0.1	20.0	0.85	143	142	143	69	77	48.591549	54.225352	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752
+0.8	0.0	20.0	0.95	136	135	136	66	73	48.888889	54.074074	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752
+0.8	0.1	20.0	1.0	130	129	130	63	72	48.837209	55.813953	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752
+1.0	-0.1	25.0	0.85	143	142	143	69	77	48.591549	54.225352	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752
+1.0	0.0	25.0	0.95	136	135	136	66	73	48.888889	54.074074	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752
+1.0	0.1	25.0	1.0	130	129	130	63	72	48.837209	55.813953	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752
+1.2	-0.1	30.0	0.85	143	142	143	69	77	48.591549	54.225352	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752
+1.2	0.0	30.0	0.95	136	135	136	66	73	48.888889	54.074074	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752
+1.2	0.1	30.0	1.0	130	129	130	63	72	48.837209	55.813953	vae_candidate_000926	vae_candidate_000058	vae_candidate_000212	vae_candidate_000752

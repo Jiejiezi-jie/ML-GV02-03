@@ -1,0 +1,37 @@
+{
+  "evaluation": "hypothetical addition of reliable pairs, other evidence fixed",
+  "domain_pool_size": 136,
+  "minimum_resolved_fraction": 0.5,
+  "required_resolved_pairs": 68,
+  "baseline_ranking_pool_size": 114,
+  "baseline_rank_20_score": 0.6108418271422535,
+  "unresolved_pairs_tested_singly": 2642,
+  "single_pairs_changing_top20": 0,
+  "minimum_added_pairs_for_possible_top20_change": 2,
+  "candidates": [
+    {
+      "sequence_id": "vae_candidate_000318",
+      "baseline_resolved_pairs": 67,
+      "added_pairs": 1,
+      "score_bounds": [
+        0.6015008224376078,
+        0.6051772930258431
+      ]
+    },
+    {
+      "sequence_id": "vae_candidate_000926",
+      "baseline_resolved_pairs": 66,
+      "added_pairs": 2,
+      "score_bounds": [
+        0.6367243329813891,
+        0.6440772741578596
+      ],
+      "unknown_partners": 69,
+      "partner_combinations": 2346,
+      "rank_bounds": [
+        11,
+        12
+      ]
+    }
+  ]
+}
