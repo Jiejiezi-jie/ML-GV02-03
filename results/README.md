@@ -6,6 +6,7 @@
 - [`gv02_03_v2/pareto_analysis_member_a_v1/`](gv02_03_v2/pareto_analysis_member_a_v1/)：选做实验 6，四维前沿、10 对 104 的序列特征对照、长度匹配及 100 次等价最优匹配敏感性。入口为 [EXPERIMENT_6_REPORT.md](gv02_03_v2/pareto_analysis_member_a_v1/EXPERIMENT_6_REPORT.md)。
 - [四项探索报告](gv02_03_v2/exploration_member_a_v1/EXPLORATION_REPORT.md)：自定义组成一致性维度、三策略配对覆盖、相关指标权重对照、门槛换榜分解。附逐条结果、完整排名和[答辩总图](gv02_03_v2/exploration_member_a_v1/figures/exploration_summary.png)。
 - [参考库更新实验](gv02_03_v2/reference_update_member_a_v1/REFERENCE_UPDATE_REPORT.md)：冻结候选与评分口径，比较参考入库、整簇撤回和等量匹配对照，并穷举单条和双条撤回。附[增删对照图](gv02_03_v2/reference_update_member_a_v1/figures/reference_update_summary.png)和[关键簇保留量曲线](gv02_03_v2/reference_update_member_a_v1/figures/reference_retention.png)。
+- [轮转名单去冗余](gv02_03_v2/round_robin_dedup_member_a_v1/README.md)：固定 Top-20 预算和轮转推荐次数，比较相近配对、质量和覆盖率。附重排名单、参数对照表和答辩图。
 - [`validation/README.md`](validation/README.md)：验证记录索引；最新目录验收位于 [`delivery_20261007/`](validation/delivery_20261007/)，新增前沿分析验证位于 [`experiment6_20261007/`](validation/experiment6_20261007/)。每份记录都保留实际执行范围。
 - 正式解读及图表位于 [`../reports/`](../reports/)，阅读入口为 [PROJECT_REPORT.md](../reports/PROJECT_REPORT.md)。
 

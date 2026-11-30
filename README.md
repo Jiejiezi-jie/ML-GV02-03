@@ -98,6 +98,8 @@ python experiments/build_project_report.py --output results/reproductions/report
 
 [参考库更新实验](results/gv02_03_v2/reference_update_member_a_v1/REFERENCE_UPDATE_REPORT.md)用同源簇隔离的参考划分模拟入库、撤簇和等量删减，并用保留量曲线与单条、双条撤回穷举检验何时需要重排名单。
 
+[轮转名单去冗余实验](results/gv02_03_v2/round_robin_dedup_member_a_v1/README.md)在固定 Top-20 预算下保留每维的推荐机会，比较相近配对、四维均分与可靠配对覆盖率。
+
 最近一次计算验收（2026-10-07）在独立 Git 副本中通过 **333 项测试**。主评价 44 个产物中，42 个与发布版本字节一致，2 张图仅有渲染字节差异，数值、名单和行序一致；前沿分析的 24 个产物及清单逐字节一致。记录见[交付验收](results/validation/delivery_20261007/README.md)，其中的文档哈希保留该次验收的快照，后续 README 编辑以 Git 提交记录为准。
 
 <a id="results"></a>
