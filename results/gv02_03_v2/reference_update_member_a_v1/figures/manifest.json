@@ -1,0 +1,18 @@
+{
+  "analysis_manifest_sha256": "5cbcfb46853fef578d3ba7d6cf21dd312c3c6b83017f03d244a9eaa98211cfd4",
+  "code_sha256": {
+    "plot_reference_update.py": "e7a09cc909daae93268d6576c8060c69d4887eb44f3e8a364fc051d931d6090c",
+    "plot_exploration.py": "1c7cb964ba31d434013a724378e1bf7313a875e01e976ffa517524677bb3f755"
+  },
+  "versions": {
+    "python": "3.6.12",
+    "matplotlib": "3.3.4",
+    "numpy": "1.19.5"
+  },
+  "output_sha256": {
+    "reference_retention.png": "feebeb49d5961e20256441fa52d158795118c39d0071c37eda49cefb1089b07e",
+    "reference_retention.svg": "a92b89f511951c20a41f469c076851c5f7a1736d81fda5be969c1304d659ce54",
+    "reference_update_summary.png": "e802d29934280b981705765c87281a60be608ac8875506547a441b47299c95cc",
+    "reference_update_summary.svg": "a4dc4e9854bce7cb18bab8f44afd39e9e0cbf1b395ba32d7ed10bdf35ed93098"
+  }
+}

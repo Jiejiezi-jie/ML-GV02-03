@@ -1,0 +1,4 @@
+before	after	reference_count_before	reference_count_after	eligible_before	eligible_after	newly_rankable	candidates_with_lower_novelty	mean_novelty_reduction	maximum_novelty_reduction	top20_replacements	top20_jaccard	entrants_newly_rankable	fixed_cohort_top20_replacements
+train	train_validation	277	310	114	114	0	0	0.0	0.0	0	1.0	0	0
+train_validation	all	310	346	114	114	0	0	0.0	0.0	0	1.0	0	0
+train	all	277	346	114	114	0	0	0.0	0.0	0	1.0	0	0

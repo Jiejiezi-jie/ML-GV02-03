@@ -1,0 +1,109 @@
+{
+  "source_commits": {
+    "b": "10d9da8ef31cd8ec998ab53bec84252f331c64a6",
+    "c": "894f1fa80a8a0f5854e3816a9298c0c320197dbf"
+  },
+  "input_sha256": {
+    "results/gv02_03_v2/d_evaluation_member_a_v1/manifest.json": "abd4e0626f44bddf421333b16d1f795df7c8f49e16f9075a9c020686155da22c",
+    "results/gv02_03_c_handoff_member_a_v1/qc_similarity_manifest.json": "362724c10be7d61cea1dd03884ffec9b372980b6c29026853ee8dc80a56b7784",
+    "data/processed/gv02_03_v2/member_b_handoff/development_split/split_manifest.json": "28e2c439d1946a789cb3a3812d4c54f1cce0502dbfa9429d77c238425b501f30",
+    "data/processed/gv02_03_v2/member_b_handoff/development_split/sequence_manifest.tsv": "dd8ebe156114409bdc3a38c5c14a75472e1138f419b1f989601e670ac8b6ca27",
+    "data/processed/gv02_03_v2/member_b_handoff/development_split/train.fasta": "9a61890554773212d763cf0cbc99248f7631a4375bbb43e89db79f5285a02239",
+    "data/processed/gv02_03_v2/member_b_handoff/development_split/validation.fasta": "1713b8a31b509846354577b2b1c65be08ebf657b0229c271363489c7d4d88283",
+    "data/processed/gv02_03_v2/member_b_handoff/development_split/test.fasta": "64ce65c60b32e9b182808eb84131ca70bf39f39e7c97d2614f2a0641b9f9839f",
+    "data/processed/gv02_03_v2/member_b_handoff/gvpa_training_eligible.fasta": "9a38015ecd3aaf283af3501f354db3cc23ea4e89045cb75f53cc30a7f9635bc9",
+    "results/gv02_03_v2/d_evaluation_member_a_v1/ranking_pool_scores.tsv": "05d52d7375520ed34b2c1ac036d9db0d5245bef778907f44fe34cc7ea30dd76d",
+    "results/gv02_03_v2/d_evaluation_member_a_v1/ranking_pool.fasta": "94ddee988ddde20e15107106b5542c4841184333293391fa1e5947313cbc3f88",
+    "results/gv02_03_c_handoff_member_a_v1/trusted_similarity.tsv": "40f9d33b71481534a34dace09321d44dd4b764e3819848ffa2b9c3df76b86d89",
+    "results/gv02_03_v2/d_evaluation_member_a_v1/weighted_sum_top20.tsv": "8d37d2219b724712755efca9d8342143a925f8da2887cb44e8f9ed33c2db11c7"
+  },
+  "code_sha256": {
+    "experiments/run_reference_update.py": "87cdad470b4b5cec6d1d75862d8e03c4172006529287ce60a87bc11f539d853d",
+    "src/gv_eval/exploration_common.py": "baa41e95081e4d232f2d66016b8815a468c2e684fb256f9825baf4ae43a3b743",
+    "src/gv_eval/io.py": "9cc74a561cac55f5096570789122df726614428064e725ca89f0bc6cec58fd50",
+    "src/gv_eval/similarity.py": "3b971af749aa6e302f7445711fab22f29fb52e779efee7e1f780850cb8c2bddf",
+    "src/gv_eval/nearest_reference.py": "d2f6266c46dbc4b7ab3eab775d677bc38a1ec82f6d958f9e74dab4d38cdfb717"
+  },
+  "alignment": {
+    "gap_open_score": -10.0,
+    "gap_extend_score": -0.5,
+    "minimum_coverage": 0.8,
+    "minimum_identity": 0.2,
+    "minimum_score": 0.0,
+    "minimum_aligned_residues": 20,
+    "maximum_sequence_length": 2000,
+    "maximum_pairs": 500000
+  },
+  "ranking_metrics": [
+    "constraint_score",
+    "conservation_score",
+    "novelty_score",
+    "uniqueness_score"
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "seed": 42,
+  "matched_trials": 250,
+  "length_bin_upper_edges": [
+    95,
+    130
+  ],
+  "retention_counts": [
+    0,
+    1,
+    3,
+    5,
+    10,
+    20,
+    30,
+    40,
+    60,
+    80,
+    90,
+    95,
+    100,
+    113
+  ],
+  "checks": {
+    "same_reference_sequences_as_frozen_release": 346,
+    "full_reference_results_reproduced": 114,
+    "complete_top20_order_reproduced": true,
+    "isolated_cluster_withdrawals": 31,
+    "matched_withdrawals": 250,
+    "critical_cluster_retention_cases": 3500,
+    "exact_small_withdrawal_cases": 60031
+  },
+  "versions": {
+    "python": "3.11.16",
+    "biopython": "1.88",
+    "numpy": "2.4.6",
+    "pyyaml": "6.0.3"
+  },
+  "output_sha256": {
+    "REFERENCE_UPDATE_REPORT.md": "b6a1b3d2cf722b745225ff4b87622d847c81eb8d48fe5bdd7746c6e8d494ddf5",
+    "cluster_withdrawal.tsv": "0c5efb19a5933c321b5d6ca67ee6ead15ebd03d8c6dfcf15eeae89361795cff3",
+    "cluster_withdrawal_candidates.tsv": "2967f878c485b85ef1b8eaf21d9cc06e6c05fcc2d5e903baaa694dc9aaf45ccb",
+    "critical_cluster_draw_order.tsv": "3df9dabf959cd27f3fdd101c0a005ea0389ebf59d7174144d7a2b059795f5e23",
+    "critical_cluster_retention_summary.tsv": "5cc869427468d8f1686e013afd360e97106ab043f42ec4ef0dbab0fa0ef4e542",
+    "critical_cluster_retention_trials.tsv": "0c9e906458e5a839ba64fe3ad9c62a8f9b51aec2721d5342bec287c6b01adc26",
+    "matched_controls.tsv": "8a969aaf6ae0394ea6168eea262182fa4c5a3fee71e512b788f2e170ddc46933",
+    "matched_reference_draws.tsv": "deaad722f707d4bdde66c49636e6ebaf8864220c21b781257b1619531ad1c73f",
+    "matched_trials.tsv": "f0e7b8f449faaeedc114e6df7cd3207e0044211e969a597d0da771b8d59dba36",
+    "matched_withdrawal_reference_draws.tsv": "89029bd4a3255a6dbfa9cd28e257e0338b7657853f707283035399c33004e58a",
+    "matched_withdrawal_trials.tsv": "d03a2573760787640830793158551ec764bdfd9b411caed09449b92a7d731f33",
+    "reference_distance_index.json": "579c3f23587202119edba8ea5e07d4635974e6433999fa4166c7bb5207ae74ae",
+    "reference_distances.npy": "89cb25442d672e92b3629a32d705354d0d017b59b7b9d5a73da1b0f97944a648",
+    "reference_hit_coverage.tsv": "bb0287e923ae700fa92818f403a92fb8c4efb0a5663b381198f1d107a3a15fb9",
+    "reference_panels.tsv": "4b471b7cf4fb411d8a5693a1bd79fd547d96d5637cc9383ded4364160579c196",
+    "review_queue.tsv": "edd5011a7b25c0216e5c77aa0a93e94d3ab649bd67791962ceacacd2feb2acb1",
+    "single_cluster_additions.tsv": "14e199f04c93ddf4ca5c2958ec2b1fb73b80b60f17d5a9e5df66af65df662d61",
+    "single_reference_withdrawal.tsv": "da73af216dd68658b031de70fe5c1d339583032810348e0af9cb6a125072105f",
+    "small_withdrawal_summary.tsv": "fc013239d3851a4783fb8b1ea04f3756e25326b0808a9501b4593bf7c0bd774a",
+    "small_withdrawal_top20_changes.tsv": "5c96db14492529e941bf693e74679201df2c88f2768d069274e39585b8eb1b1a",
+    "update_summary.tsv": "98a414e2f9144abd8d744867ef26f33ec8c1feca07c1ab8ee40b3183b794caa7"
+  }
+}

@@ -1,0 +1,4 @@
+split	references	candidates_with_reliable_hit	candidates_with_tied_or_best_full_panel_hit	resolved_pairs	possible_pairs
+train	277	114	114	16569	31578
+validation	33	113	0	1688	3762
+test	36	113	1	1576	4104
