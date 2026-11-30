@@ -1,0 +1,117 @@
+{
+  "model": "S4PRED",
+  "git_version": "7f309dfc9a8155efdf30113fb4cb0affb40aeb7e",
+  "device": "CPU",
+  "python": "3.11.16",
+  "torch": "2.6.0+cpu",
+  "biopython": "1.88",
+  "protocol_hash": "1bb81eaaed5c3b0dd82512ea515d5d782e72aae69edc3759e7c0c7a2a9db4999",
+  "model_hashes": {
+    "weights_1.pt": "3776a95c56fe49fda9e07692501dcb01a4f0e88aba94a6d39eaa2ec9999e8ee7",
+    "weights_2.pt": "f80109458a37388cf89cb7f0df0f0ed5cb4b5a5264fcb67f371ddbdd2ab61711",
+    "weights_3.pt": "a8f241eb8931ba790f0d8f4971bfd944f1240862a7ade76a85ad502b8e02fda2",
+    "weights_4.pt": "571a624f303d61657fd075c23963167f92762cb3ff3e1195906d320487021f84",
+    "weights_5.pt": "e85894c465f01326ad428b500cba6621c43813f69de7ce0c5f75f54349eadc78"
+  },
+  "input_hashes": {
+    "reference": "0ac6f114b604ee196522151b6a84ad6470f65023a38377a64847667e45523f58",
+    "natural_holdout": "64ce65c60b32e9b182808eb84131ca70bf39f39e7c97d2614f2a0641b9f9839f",
+    "ranking_pool": "94ddee988ddde20e15107106b5542c4841184333293391fa1e5947313cbc3f88"
+  },
+  "reference": {
+    "score": 0.7885307400932401,
+    "segments": [
+      {
+        "name": "alpha1",
+        "target": "H",
+        "length": 11,
+        "mapped": 11,
+        "correct": 10,
+        "mean": 0.8895454545454545
+      },
+      {
+        "name": "beta1",
+        "target": "E",
+        "length": 11,
+        "mapped": 11,
+        "correct": 10,
+        "mean": 0.6495454545454545
+      },
+      {
+        "name": "beta2",
+        "target": "E",
+        "length": 12,
+        "mapped": 12,
+        "correct": 12,
+        "mean": 0.8384166666666667
+      },
+      {
+        "name": "alpha2",
+        "target": "H",
+        "length": 13,
+        "mapped": 13,
+        "correct": 11,
+        "mean": 0.7766153846153846
+      }
+    ],
+    "passed": true
+  },
+  "stage": "completed",
+  "controls": {
+    "scorable": 36,
+    "total": 36,
+    "positive": 36,
+    "median_delta": 0.42558771538918594,
+    "clusters": 6,
+    "passed": true
+  },
+  "candidates": {
+    "scorable": 114,
+    "overlap": 17,
+    "entered": [
+      "vae_candidate_000264",
+      "vae_candidate_000493",
+      "vae_candidate_000582"
+    ],
+    "left": [
+      "vae_candidate_000058",
+      "vae_candidate_000345",
+      "vae_candidate_000347"
+    ],
+    "top20_means": {
+      "four": {
+        "constraint_score": 0.896721311475,
+        "conservation_score": 0.9891304347750001,
+        "novelty_score": 0.30732104320935,
+        "uniqueness_score": 0.4051281227389,
+        "structure_score": 0.7839221518065268
+      },
+      "five": {
+        "constraint_score": 0.91844262295,
+        "conservation_score": 0.993478260865,
+        "novelty_score": 0.28507168733154997,
+        "uniqueness_score": 0.38913557185195,
+        "structure_score": 0.8051935241841491
+      }
+    },
+    "correlations": {
+      "constraint_score": {
+        "pearson": 0.54876433063364,
+        "spearman": 0.46393372800618643
+      },
+      "conservation_score": {
+        "pearson": 0.5594540909652034,
+        "spearman": 0.4254057728908354
+      },
+      "novelty_score": {
+        "pearson": -0.45477320920478054,
+        "spearman": -0.38322278975995744
+      },
+      "uniqueness_score": {
+        "pearson": -0.4876312894480558,
+        "spearman": -0.3932970170713433
+      }
+    },
+    "scores_sha256": "05d52d7375520ed34b2c1ac036d9db0d5245bef778907f44fe34cc7ea30dd76d"
+  }
+}

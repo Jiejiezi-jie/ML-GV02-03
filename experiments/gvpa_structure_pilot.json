@@ -1,0 +1,18 @@
+{
+  "stage": "reference check before ranking",
+  "method": "NetSurfP-3.0",
+  "reference": "7R1C",
+  "author_chain": "N",
+  "segments_from_pdb_records_1based_inclusive": [
+    ["alpha1", "H", 11, 21],
+    ["beta1", "E", 24, 34],
+    ["beta2", "E", 37, 48],
+    ["alpha2", "H", 50, 62]
+  ],
+  "metric": "mean of the four segment means of target Q3 probability",
+  "reference_gate": "For each of the four segments, a strict majority of positions must have the experimental Q3 label as the predicted top class. Report per-segment counts and probabilities.",
+  "coverage_gate_for_other_sequences": "Require at least 80% aligned reference positions in every segment, report coverage separately.",
+  "controls": "Freeze mapping independently of predicted Q3. Compare real labels with every nonzero cyclic shift of the four-segment annotation over the reference core. Report paired true-minus-shift differences with matched masks on held-out natural sequences.",
+  "controls_gate": "Median paired real-minus-mean-shift score must be positive across scorable held-out sequences and a majority must show a positive difference. Treat this as a descriptive pilot, report scorable counts and cluster structure.",
+  "top20_comparison": "Among scorable released candidates compare original equal weights to five equal weights and preserve stable ID tie-breaking."
+}
