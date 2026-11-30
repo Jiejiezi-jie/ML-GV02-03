@@ -1,0 +1,74 @@
+{
+  "source_commits": {
+    "b": "10d9da8ef31cd8ec998ab53bec84252f331c64a6",
+    "c": "894f1fa80a8a0f5854e3816a9298c0c320197dbf"
+  },
+  "input_sha256": {
+    "release/manifest.json": "abd4e0626f44bddf421333b16d1f795df7c8f49e16f9075a9c020686155da22c",
+    "release/ranking_pool_scores.tsv": "05d52d7375520ed34b2c1ac036d9db0d5245bef778907f44fe34cc7ea30dd76d",
+    "release/weighted_sum_top20.tsv": "8d37d2219b724712755efca9d8342143a925f8da2887cb44e8f9ed33c2db11c7",
+    "release/pareto_top20.tsv": "a7af2aff8ac11fdd705a15447cedadf2cf079df0034555fd552c7282578055b7",
+    "release/dimension_round_robin_top20.tsv": "eee947469ca883563c011aab68c95584ac83181ab471c61d0cf12d28d8cc2d0e",
+    "release/ranking_distance.npy": "012ec49af134662c5c709b04e5bd2a80b3cfece6364b1b70ddf25e2286a3c652",
+    "release/ranking_distance_ids.json": "6f5e8305d9c55c7c01d7f85a5192bb295374f747ebf5c2631b7c52133a1c3c87",
+    "c:results/gv02_03_c_handoff_member_a_v1/qc_similarity_manifest.json": "362724c10be7d61cea1dd03884ffec9b372980b6c29026853ee8dc80a56b7784",
+    "b:results/gv02_03_v2/vae_member_a_v1/scoring/tables/candidate_scores.tsv": "2c97677350ed5812ad41b70e9c355068cf1ee668bc74479609082c0a5c2e18b9",
+    "b:results/gv02_03_v2/vae_member_a_v1/scoring/summary.json": "ca3ce573b8b2212957c8c7ccd335c6dd6519c361ea8da88d9e85fe8506f25752",
+    "c:results/gv02_03_c_handoff_member_a_v1/main_pairwise.tsv": "7b4382aba58de0c7db0be7f36c30fa9e5e2e30b381022214315886e7a7ed6a4d",
+    "release/random_baseline.tsv": "fad89c0c1e4e55b697e215e81dc991c49ce39e43a63f2c2bc6b4074fda355a31",
+    "b:data/processed/gv02_03_v2/member_b_handoff/gvpa_training_eligible.fasta": "9a38015ecd3aaf283af3501f354db3cc23ea4e89045cb75f53cc30a7f9635bc9",
+    "b:data/processed/gv02_03_v2/member_b_handoff/development_split/train.fasta": "9a61890554773212d763cf0cbc99248f7631a4375bbb43e89db79f5285a02239",
+    "release/inputs/frozen_candidates.fasta": "d93b92170977fad475104f58c3a6579d2dd6bee4d99c935d94978db454af7d88",
+    "release/candidate_audit.tsv": "fa362cf3873fed58f4ba7730f2da34232c910281294940d1dbdc3f3a91ec66a5",
+    "c:results/gv02_03_c_handoff_member_a_v1/trusted_similarity.tsv": "40f9d33b71481534a34dace09321d44dd4b764e3819848ffa2b9c3df76b86d89",
+    "c:results/gv02_03_c_handoff_member_a_v1/main_distance.npy": "0bedbe8fc6269db8a488a4c598ef8ab315da6d1eab46e883e5802c32efcbaf2b",
+    "c:results/gv02_03_c_handoff_member_a_v1/main_distance_ids.json": "b30dabf95520e5c6b0305d37ac929312339ddea751f6eac6fe0b38741560a10a",
+    "release/threshold_coverage_sensitivity.tsv": "190f3c85573f4e00150040c831493a7270e17f0da9a479ec3c9356dc6e409c4b"
+  },
+  "code_sha256": "e736a44f0b2d7dca967c975dc4825d4b8c988a13005485dd351e90420e05ec5b",
+  "support_code_sha256": {
+    "src/gv_eval/exploration_common.py": "baa41e95081e4d232f2d66016b8815a468c2e684fb256f9825baf4ae43a3b743",
+    "src/gv_eval/exploration_composition.py": "1368eeb97177899208dd45fd51670e0d5764c46ceea050312791981134b1fc4f",
+    "src/gv_eval/exploration_coverage.py": "fd5449e42b20676ae0cd6b25415c1ad7711dfb60c9220207a53c0ba9f8aa44ca",
+    "src/gv_eval/exploration_thresholds.py": "acd1d1c4303787dfebf47c7a44a1bae4902254998c4bb2916c833595c327ed8f",
+    "src/gv_eval/exploration_weights.py": "fe67642476c3eefcf1bd434aa0abba8bb575c7a0035a3cbb814e9af0aa711f41",
+    "src/gv_eval/io.py": "9cc74a561cac55f5096570789122df726614428064e725ca89f0bc6cec58fd50"
+  },
+  "versions": {
+    "python": "3.11.16",
+    "numpy": "2.4.6"
+  },
+  "checks": {
+    "random_draws_reproduced": 1000,
+    "threshold_cases_reproduced": 27,
+    "published_weighted_top20_reproduced": true,
+    "composition_jsd_reproduced": 114,
+    "matched_draws": 6000,
+    "threshold_plateau_boundary_checks": 4
+  },
+  "output_sha256": {
+    "EXPLORATION_REPORT.md": "066da1ad0f1ae7986c476ab01294c9890802fa9497a807ae61b6014711c663c4",
+    "coverage_by_novelty.tsv": "3a518b09fac0164905ac0ac839491b66bc3102927b35b7017f25f3f0bb308e94",
+    "coverage_candidate_risk.tsv": "62d4ed1ff208541d3d3ddf4e1cce9cf63889bcac72fd76dfb93e72544a82b6a6",
+    "coverage_matched_draws.tsv": "c7ba36afb22c69360561afeafa4035dbaa2299742ab438c1d99b2b04578eb2fa",
+    "coverage_matched_summary.tsv": "70a2231b35f47523b2c8d2f46984714110c03844f5a7f662aa09efa758da69ee",
+    "coverage_missing_concentration.tsv": "fe08091628bc1216f4f0b458637e305171df97c34f48e9835366e79b186fa02b",
+    "coverage_random_members.tsv": "9e52e15771a948721c24bfe3114c0726f14947a272172ea2c49418dc0728fd7d",
+    "coverage_stratification_sensitivity.tsv": "5103a58b866716453814344c1b950f59657a464d9a452c121534bcc7dfffbf8e",
+    "coverage_summary.tsv": "93616356a71d1ccd3bfe67c786f35423f7d2141eaae88417de044fe69a8b2b37",
+    "coverage_unresolved_reasons.tsv": "8fce22816bd0f8516f16770244764729aa61ec2bde2db3c698a12dc8250e47d8",
+    "custom_metric_comparison.tsv": "1ef649cab3e07354c3c753b35bb255095f9ae7ebfd95358d9240a32b32126025",
+    "custom_metric_correlations.tsv": "58eee6ccb8e99434c8929e348d17a1fa53ce414945dd68fc644dfe74ecf7bfcd",
+    "custom_metric_reference_calibration.tsv": "a4424aaad358684619116b481c873cdd97119c4a70a758ca6e73e2d6e23b8bd3",
+    "custom_metric_scores.tsv": "bfd15de10a509c6138d606b3834aeedbc3bcd9d3a0d273b09cc6757b145b4f94",
+    "custom_metric_top_lists.tsv": "bcc1de6663a06c65d8e1d5a7a5b80be3d91f5a355031c522db831b7f1a9e18de",
+    "custom_metric_tradeoff_curve.tsv": "b03e54aa2db519773545e8c8d25493eb9fdbcd3a2f5ff8d6a41ee1325edf791b",
+    "redundancy_equal_perturbation.tsv": "bd6c99394dd4a78b89e6b450ad49d7556919416837d22f5fbdd6eb8ce60b9077",
+    "redundancy_summary.tsv": "91fe7198212e28f3b9f518243b99cb767a9630e6390bc4e45020173f472c174d",
+    "redundancy_top_lists.tsv": "a4f6ea997f82b3e38b5ea0ef92d357fa80f8fa3a6856291c165ce8f0afd74c9e",
+    "threshold_counterfactuals.tsv": "a719ff2e281a1d8d1da109dfb8a9d4ed603717357f32265724c95d4dffb43471",
+    "threshold_plateau.tsv": "48eb9484cec215954bf91628cfc461891488cfcc5624297f1bb19bba6e2fcd54",
+    "threshold_ranks.tsv": "b2950ad3061c2814cd7e8da1622b0a62796ce96beb630b6b485eca98ee76b339",
+    "threshold_summary.tsv": "0c81cc1576754c7d326815d9e7bde1cbbf041f619694d06c878742887c6c0b85"
+  }
+}

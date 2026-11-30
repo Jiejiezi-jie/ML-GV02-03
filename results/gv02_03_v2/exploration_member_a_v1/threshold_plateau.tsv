@@ -1,0 +1,2 @@
+domain_pool_size	possible_pairs_per_candidate	lower_exclusive	upper_inclusive	lower_boundary_candidate	lower_boundary_resolved_pairs	upper_boundary_candidate	upper_boundary_resolved_pairs	better_ranked_entrants_at_zero
+136	135	0.4888888888888889	0.5407407407407407	vae_candidate_000926	66	vae_candidate_000212	73	13

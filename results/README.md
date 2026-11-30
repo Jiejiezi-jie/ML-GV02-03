@@ -4,6 +4,7 @@
 
 - [`gv02_03_v2/d_evaluation_member_a_v1/`](gv02_03_v2/d_evaluation_member_a_v1/)：1,000 条审计记录、114 条排名候选、三策略 Top-10/20/50、相关性、消融、鲁棒性及随机对照。
 - [`gv02_03_v2/pareto_analysis_member_a_v1/`](gv02_03_v2/pareto_analysis_member_a_v1/)：选做实验 6，四维前沿、10 对 104 的序列特征对照、长度匹配及 100 次等价最优匹配敏感性。入口为 [EXPERIMENT_6_REPORT.md](gv02_03_v2/pareto_analysis_member_a_v1/EXPERIMENT_6_REPORT.md)。
+- [四项探索报告](gv02_03_v2/exploration_member_a_v1/EXPLORATION_REPORT.md)：自定义组成一致性维度、三策略配对覆盖、相关指标权重对照、门槛换榜分解。附逐条结果、完整排名和[答辩总图](gv02_03_v2/exploration_member_a_v1/figures/exploration_summary.png)。
 - [`validation/README.md`](validation/README.md)：验证记录索引；最新目录验收位于 [`delivery_20261007/`](validation/delivery_20261007/)，新增前沿分析验证位于 [`experiment6_20261007/`](validation/experiment6_20261007/)。每份记录都保留实际执行范围。
 - 正式解读及图表位于 [`../reports/`](../reports/)，阅读入口为 [PROJECT_REPORT.md](../reports/PROJECT_REPORT.md)。
 

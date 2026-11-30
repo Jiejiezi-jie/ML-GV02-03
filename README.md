@@ -92,6 +92,8 @@ python experiments/build_project_report.py --output results/reproductions/report
 
 报告生成入口读取并核验已发布评价和前沿分析结果。QC、全局比对的扩展复现、测试与自定义输入详见[复现说明](docs/REPRODUCIBILITY.md)。
 
+结题探索分析另见[四项探索报告](results/gv02_03_v2/exploration_member_a_v1/EXPLORATION_REPORT.md)。报告包含自定义组成一致性评分、配对覆盖落差、双指标权重对照及门槛换榜分解，并给出复现命令。
+
 最近一次计算验收（2026-10-07）在独立 Git 副本中通过 **333 项测试**。主评价 44 个产物中，42 个与发布版本字节一致，2 张图仅有渲染字节差异，数值、名单和行序一致；前沿分析的 24 个产物及清单逐字节一致。记录见[交付验收](results/validation/delivery_20261007/README.md)，其中的文档哈希保留该次验收的快照，后续 README 编辑以 Git 提交记录为准。
 
 <a id="results"></a>
