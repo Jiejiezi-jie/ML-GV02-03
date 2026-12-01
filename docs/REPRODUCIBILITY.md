@@ -57,7 +57,7 @@ python experiments/run_pareto_analysis.py --output results/reproductions/pareto_
 
 扩展入口重算候选 QC、全局参考比对、同类距离、复核汇总和筛选实验。参考家族产物、全 Pfam 与 PureseqTM 发布表经过哈希核验，但该入口不重新调用这些外部工具。
 
-原始 VAE checkpoint 应位于 `models/generator/sequence_vae/member_a_v1_seed42/best.pt`，当前未交付。训练和生成的记录保留原权重 SHA-256。重新训练会建立新权重、新批次，不能自动视作原始 1,000 条候选的重放。
+原生成配置中的 VAE 权重路径为 `models/generator/sequence_vae/member_a_v1_seed42/best.pt`。生成分支独有的权重已归档在 [data/branch_assets/feat-sequence-vae/](../data/branch_assets/feat-sequence-vae/README.md)，其中 `best.pt` 与训练、生成清单的 SHA-256 相同。原采样和训练未在本次整理中重跑。重新训练得到的新权重、新批次不能直接视为原 1,000 条候选的重放。
 
 清理前的 304 项测试及集成记录已归档，可在标签 `archive/pre-final-delivery-20261007` 下的 `results/gv02_03_v2/integration_20260928/` 查看。2026-09-28 交付整理后的 302 项测试、完整复现与独立副本检查保留在 `results/validation/`；2026-10-07 的前沿分析验证见其 `experiment6_20261007/` 子目录，333 项测试通过。原 44 个评价输出保持不变。历史记录保留原始日期和范围，不代表本次重新执行了外部建模或扫描。
 

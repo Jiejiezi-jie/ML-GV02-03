@@ -6,6 +6,8 @@
 
 **阅读入口：** [从零理解项目](docs/PROJECT_GUIDE.md) · [实验报告](reports/PROJECT_REPORT.md) · [中期材料](reports/midterm/README.md) · [方法定义](docs/METHODS.md) · [复现说明](docs/REPRODUCIBILITY.md)
 
+**交付入口：** [数据、代码与支撑材料](support/README.md) · [分支交接索引](support/BRANCHES.md)
+
 **本页导航：** [评价指标](#metrics) · [快速运行](#run) · [数据与筛选结果](#results) · [逐项实验与图表](#experiments) · [目录说明](#directories) · [适用范围](#scope)
 
 ## 项目能力
@@ -368,4 +370,4 @@ references/conflict_review/              标签争议的来源响应与人工复
 
 结果用于候选排序和后续验证规划。参考集仍为暂定版本，尚无表达、结构、组装或功能实验确认。未知距离保留为缺失值；集合多样性同时报告配对覆盖率及上下界，不能仅凭已解析对均值判断整体优劣。
 
-GRU-VAE 训练与生成代码作为扩展保留。原始权重未交付，原训练与采样尚不能重放；冻结候选的评价和筛选不依赖该权重。完整家族建模、Pfam 和 PureseqTM 重扫需要额外工具及数据库，现有复现流程会明确区分重新计算与已有证据核验。
+GRU-VAE 训练与生成代码作为扩展保留。[生成分支权重](data/branch_assets/feat-sequence-vae/README.md)已按原字节归档，`best.pt` 与训练和生成清单的哈希一致。本次未重跑原训练与采样；冻结候选的评价和筛选不依赖权重。完整家族建模、Pfam 和 PureseqTM 重扫需要额外工具及数据库，现有复现流程会明确区分重新计算与已有证据核验。

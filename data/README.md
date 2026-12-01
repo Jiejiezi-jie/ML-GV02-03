@@ -6,6 +6,7 @@
 | --- | --- |
 | `raw/` | 天然序列来源与经审阅条目，保留原始 FASTA |
 | `generated/sequence_vae/member_a_v1_seed42/` | 1,000 条生成序列、逐条采样元数据与生成清单 |
+| [`branch_assets/feat-sequence-vae/`](branch_assets/feat-sequence-vae/README.md) | 生成分支的两份模型权重及哈希，冻结评价无需加载 |
 | `processed/gv02_03_v2/reference/` | 竞争性家族鉴定后的参考分类、负对照与种子 |
 | `processed/gv02_03_v2/member_b_handoff/` | 346 条保守参考及其发布清单 |
 | `processed/gv02_03_v2/member_b_handoff/development_split/` | 按同源簇隔离的 277/33/36 划分及词表 |
